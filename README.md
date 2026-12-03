@@ -20,7 +20,7 @@ pnpm dev
 The site uses the GitHub Pages base path, so the local preview is available at:
 
 ```text
-http://localhost:4321/portfolio/
+http://localhost:4321/Portfolio/
 ```
 
 ## Build
@@ -34,10 +34,10 @@ pnpm preview
 
 The site is configured for a GitHub Pages project site:
 
-- Repository: `TheJuanRojasR/portfolio`
-- Site URL: `https://thejuanrojasr.github.io/portfolio/`
+- Repository: `TheJuanRojasR/Portfolio`
+- Site URL: `https://thejuanrojasr.github.io/Portfolio/`
 - Astro `site`: `https://thejuanrojasr.github.io`
-- Astro `base`: `/portfolio`
+- Astro `base`: `/Portfolio`
 
 The workflow at `.github/workflows/deploy.yml` builds and deploys the site on every push to `main`.
 

@@ -4,11 +4,11 @@ import sitemap from '@astrojs/sitemap';
 
 import tailwindcss from '@tailwindcss/vite';
 
-// GitHub Pages project site: https://thejuanrojasr.github.io/portfolio/
+// GitHub Pages project site: https://thejuanrojasr.github.io/Portfolio/
 // If the repository is renamed, update `base` to match the new repo name.
 export default defineConfig({
   site: 'https://thejuanrojasr.github.io',
-  base: '/portfolio',
+  base: '/Portfolio',
   trailingSlash: 'always',
   devToolbar: {
     enabled: false
